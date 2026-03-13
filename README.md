@@ -1,29 +1,25 @@
-Overview
+# MindScope – Workplace Mental Health Analytics Dashboard
 
-This project is a Tableau dashboard analyzing mental health survey data. It explores how factors like work environment, demographics, and company policies impact mental health in the workplace.
+## Overview
+MindScope is a Tableau-based data visualization project analyzing workplace mental health trends using survey data. The dashboard highlights relationships between workplace conditions, demographics, and mental health indicators.
 
-Features
+## Features
+- Interactive Tableau dashboard
+- Multiple data visualizations
+- Demographic and workplace analysis
+- Filter-based exploration
 
-Interactive visualizations
+## Key Insights
+- Mental health trends across workplace environments
+- Impact of employer support on employee mental health
+- Demographic differences in mental health reporting
 
-Demographic analysis
+## Tools Used
+- Tableau
+- Data Visualization
+- Data Analysis
 
-Workplace mental health trends
-
-Filters for exploring multiple variables
-
-Tools Used
-
-Tableau
-
-Data Visualization
-
-Data Analysis
-
-Insights
-
-Mental health trends across industries
-
-Impact of workplace support systems
-
-Demographic differences in mental health reporting
+## Applications
+- Workplace wellbeing analysis
+- HR analytics
+- Organizational mental health awareness
